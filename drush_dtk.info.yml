@@ -1,0 +1,5 @@
+name: 'Drush DTK'
+type: module
+description: 'Token-saving defaults for common Drush commands. Auto-selects compact output fields for pm:list unless the user overrides them.'
+package: 'Drush DTK'
+core_version_requirement: ^11
