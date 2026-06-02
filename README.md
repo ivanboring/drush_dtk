@@ -21,14 +21,14 @@ tokens. The original commands and their behaviour are otherwise untouched.
 
 ## Compressed commands
 
-| Command | Default applied | Example before → after |
+| Command | Default applied | Savings |
 |---|---|---|
-| `pm:list` (`pml`) | `--status=enabled\|disabled` → `--fields=name`; otherwise `--fields=name,status`; CSV | 50 KB → ~1.3 KB |
-| `core:requirements` (`rq`) | `--severity=1` (warnings + errors only), `--fields=title,severity`, CSV | 13 KB → ~440 B |
-| `config:status` (`cst`) | CSV + state tokens (see below) | 8.7 KB → ~4.8 KB |
-| `views:list` (`vl`) | `--fields=machine-name,status`, CSV | 5 KB → ~580 B |
-| `watchdog:show` (`ws`) | `--fields=type,severity,message`, CSV | 2.7 KB → ~1.1 KB |
-| `role:list` (`rls`) | `--fields=rid,label`, CSV (native default is YAML) | 1.4 KB → ~140 B |
+| `pm:list` (`pml`) | `--status=enabled\|disabled` → `--fields=name`; otherwise `--fields=name,status`; CSV | up to 90% |
+| `core:requirements` (`rq`) | `--severity=1` (warnings + errors only), `--fields=title,severity`, CSV | up to 97% |
+| `config:status` (`cst`) | CSV + state tokens (see below) | up to 45% |
+| `views:list` (`vl`) | `--fields=machine-name,status`, CSV | up to 80% |
+| `watchdog:show` (`ws`) | `--fields=type,severity,message`, CSV | up to 50% |
+| `role:list` (`rls`) | `--fields=rid,label`, CSV (native default is YAML) | up to 50% |
 | `queue:list` | CSV | small |
 | `migrate:status` (`ms`) | CSV | varies |
 | `field:info` (`fi`) | CSV | varies |
